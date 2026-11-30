@@ -282,7 +282,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; } // shows a list of important hotkeys.
 
     Mod+Q { spawn "kitty"; }
-    Mod+L { spawn "firefox"; }
+    Mod+L { spawn "librewolf"; }
     Mod+R { spawn "rofi" "-show" "drun"; }
     Mod+E { spawn "nautilus"; }
     Mod+W { spawn-sh "pkill yambar || yambar"; }

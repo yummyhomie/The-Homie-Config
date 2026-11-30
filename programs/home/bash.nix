@@ -24,6 +24,7 @@
       alias ni='vim ~/The-Homie-Config/programs/wm-niri/config.kdl'
       alias stylix='vim ~/The-Homie-Config/programs/home/stylix-home.nix'
       alias yam='vim ~/The-Homie-Config/programs/home/yambar.nix'
+      alias hacking='vim ~/The-Homie-Config/programs/home/hacking.nix'
 
       alias up='sudo systemctl start wg-quick-airvpn'
       alias down='sudo systemctl stop wg-quick-airvpn'
