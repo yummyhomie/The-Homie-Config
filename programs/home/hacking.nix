@@ -46,6 +46,7 @@ in
     burpsuite
     dig
     dnsenum
+    ffuf
     firefox                # For ZAP (command -v ...) and remember to add
     geckodriver            # it in Tools>Selenium
     gobuster
