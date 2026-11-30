@@ -1,6 +1,6 @@
 {
   description = "The-Homie-Flake! For use across all my beloved machines.";
-
+                                                                               
   inputs = {
     
     nixpkgs.url = "nixpkgs/nixos-unstable";
@@ -28,7 +28,7 @@
     lib = nixpkgs.lib;
     pkgs = nixpkgs.legacyPackages.${system};
     
-    hostname = "the-homie-laptop";   # Change per system!
+    hostname = "the-homie-machine";   # Change per system!
 
     # Determine the type and host based on the hostname.
     type =
@@ -132,15 +132,15 @@
   };
 }
 
-/*  ██████   █████    ███████    ███████████ ██████████  █████████    
-  ░░██████ ░░███   ███░░░░░███ ░█░░░███░░░█░░███░░░░░█ ███░░░░░███   
-   ░███░███ ░███  ███     ░░███░   ░███  ░  ░███  █ ░ ░███    ░░░  ██
-   ░███░░███░███ ░███      ░███    ░███     ░██████   ░░█████████ ░░ 
-   ░███ ░░██████ ░███      ░███    ░███     ░███░░█    ░░░░░░░░███   
-   ░███  ░░█████ ░░███     ███     ░███     ░███ ░   █ ███    ░███   
-   █████  ░░█████ ░░░███████░      █████    ██████████░░█████████  ██
-   ░░░░░    ░░░░░    ░░░░░░░       ░░░░░    ░░░░░░░░░░  ░░░░░░░░░  ░░  */
-
+/* ██████   █████    ███████    ███████████ ██████████  █████████ 
+  ░░██████ ░░███   ███░░░░░███ ░█░░░███░░░█░░███░░░░░█ ███░░░░░███
+   ░███░███ ░███  ███     ░░███░   ░███  ░  ░███  █ ░ ░███    ░░░ 
+   ░███░░███░███ ░███      ░███    ░███     ░██████   ░░█████████ 
+   ░███ ░░██████ ░███      ░███    ░███     ░███░░█    ░░░░░░░░███
+   ░███  ░░█████ ░░███     ███     ░███     ░███ ░   █ ███    ░███
+   █████  ░░█████ ░░░███████░      █████    ██████████░░█████████ 
+  ░░░░░    ░░░░░    ░░░░░░░       ░░░░░    ░░░░░░░░░░  ░░░░░░░░░  */
+  
 # When ur having issues with rebuild time, run these two commands
 # to check for any anomylous results. Could be it's broken upstream, 
 # and taking 30+ Minutes to rebuild/switch. 

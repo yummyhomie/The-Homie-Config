@@ -14,8 +14,9 @@
       alias nixos='sudo vim ~/The-Homie-Config/programs/nixos/shared-configs/${type}.nix'
       alias flake='vim ~/The-Homie-Config/flake.nix'
       
-      alias rebuild='nh os switch ~/The-Homie-Config -H ${hostname}'
-      alias switch='nh home switch ~/The-Homie-Config -c ${hostname}'
+      alias re='nh os switch ~/The-Homie-Config -H ${hostname}'
+      alias sw='nh home switch ~/The-Homie-Config -c ${hostname}'
+      alias bo='re && sw'
       alias config='vim ~/The-Homie-Config/machines/${host}/config.nix'
       alias home='vim ~/The-Homie-Config/machines/${host}/home.nix'
 
@@ -28,6 +29,8 @@
       alias down='sudo systemctl stop wg-quick-airvpn'
 
       alias disk='df -h /'
+
+      alias hosts='vim ~/The-Homie-Config/programs/nixos/hosts.nix'
     '';
   };
 }

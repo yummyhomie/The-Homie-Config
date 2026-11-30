@@ -3,6 +3,7 @@
 {
   imports = [
     ../gaming.nix
+    ../hosts.nix
     ../niri.nix
     ../sleep.nix
     ../stylix.nix
@@ -53,6 +54,8 @@
 
   # Hardware
   hardware.bluetooth.enable = true;
+
+  security.rtkit.enable = true;  # This line totally fixed my choppy bluetooth connections
 
   # Packages On This System
   environment.systemPackages = with pkgs; [ ];
