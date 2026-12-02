@@ -57,38 +57,40 @@
   
 # Packages 
 home.packages = with pkgs; [
-    bluetuith              # For Bluetooth functionality. Click the icon on the top-right!
-    brightnessctl
-    easyeffects
-    eog                    # Gnome image viewer
-    evolution              # For Gnome-Calendar to work with CalDav Servers
-    fastfetch
-    gimp
-    gnome-calendar
-    htop
-    jq
-    libreoffice
-    nautilus
-    nerd-fonts.symbols-only
-    networkmanager
-    nodejs_26              # For HTB reader
-    obsidian
-    openvpn
-    p7zip
-    prismlauncher
-    pulsemixer
-    signal-desktop
-    # spotify              # Just as a note, if spotify won't start -> rm -rf $HOME/.cache/spotify/
-    tailwindcss_4
-    tree
-    tutanota-desktop
-    unzip                  # To unzip files in the command line (Use "unzip!")     
-    vlc
-    waybar
-    wbg                    # Ultra light wallpaper application. Ran on autostart with Niri.
-    wireguard-tools
-    zip
-  ];
+  beyond-all-reason
+  bluetuith              # For Bluetooth functionality. Click the icon on the top-right!
+  brightnessctl
+  clonehero
+  easyeffects
+  eog                    # Gnome image viewer
+  evolution              # For Gnome-Calendar to work with CalDav Servers
+  fastfetch
+  gimp
+  gnome-calendar
+  htop
+  jq
+  libreoffice
+  nautilus
+  nerd-fonts.symbols-only
+  networkmanager
+  nodejs_26              # For HTB reader
+  obsidian
+  openvpn
+  p7zip
+  prismlauncher
+  pulsemixer
+  signal-desktop
+  # spotify              # Just as a note, if spotify won't start -> rm -rf $HOME/.cache/spotify/
+  tailwindcss_4
+  tree
+  tutanota-desktop
+  unzip                  # To unzip files in the command line (Use "unzip!")     
+  vlc
+  waybar
+  wbg                    # Ultra light wallpaper application. Ran on autostart with Niri.
+  wireguard-tools
+  zip
+];
 
   fonts.fontconfig.enable = true;
 

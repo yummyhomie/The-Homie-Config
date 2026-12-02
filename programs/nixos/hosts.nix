@@ -2,7 +2,7 @@
 
 {
   networking.extraHosts = ''
-    154.57.164.81 inlanefreight.htb
+    154.57.164.65 inlanefreight.htb
     '';
 }
 
