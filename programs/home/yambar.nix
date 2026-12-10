@@ -118,6 +118,12 @@ in
             };
           }
           {
+            label.content.string = {
+              text = "&󰟀 ";
+              on-click = "kitty calinator";
+            };
+          }
+          {
             removables = {
               content.map.conditions = {
                 "label == \"EFI\"" = {

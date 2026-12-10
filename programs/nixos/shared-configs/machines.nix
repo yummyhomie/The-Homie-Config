@@ -2,6 +2,7 @@
   # Import nixos modules & configs for all machines here!
 {
   imports = [
+    ../calinator.nix
     ../gaming.nix
     ../hosts.nix
     ../niri.nix

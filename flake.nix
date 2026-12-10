@@ -6,21 +6,24 @@
     nixpkgs.url = "nixpkgs/nixos-unstable";
 
     nixpkgs-stable.url = "nixpkgs/nixos-26.05";
+
+    calinator.url = "github:smanookian/calinator";
     
     home-manager.url = "github:nix-community/home-manager";
     
-    stylix.url = "github:nix-community/stylix";
-
+    nixcord.url = "github:4evy/nixcord";
+    
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
     
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
+    
+    stylix.url = "github:nix-community/stylix";
 
     vpn-confinement.url = "github:Maroka-chan/VPN-Confinement";
 
-    nixcord.url = "github:4evy/nixcord";
   };
 
-  outputs = { nixpkgs, home-manager, stylix, nix-minecraft, spicetify-nix, vpn-confinement, nixcord, ... }@inputs:
+  outputs = { nixpkgs, home-manager, stylix, nix-minecraft, spicetify-nix, vpn-confinement, nixcord, calinator, ... }@inputs:
 
   let
 
@@ -28,7 +31,7 @@
     lib = nixpkgs.lib;
     pkgs = nixpkgs.legacyPackages.${system};
     
-    hostname = "the-homie-laptop";   # Change per system!
+    hostname = "the-homie-machine";   # Change per system!
 
     # Determine the type and host based on the hostname.
     type =
