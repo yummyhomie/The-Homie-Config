@@ -76,10 +76,8 @@
 
   # Nix
   nix = {
+    optimise.automatic = true;
     settings = {
-      download-buffer-size = 524288000; # 500 MiB
-      auto-optimise-store = true; # This saves disk space by removing identical symlinks from the nix-store
-    
       experimental-features = [ "nix-command" "flakes" ]; # Enables flakes!
       warn-dirty = false;                                 # Blocks annoying flake warning
     };
