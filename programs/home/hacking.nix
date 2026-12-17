@@ -109,6 +109,7 @@ in
     wget
     whatweb
     whois
+    xsstrike
     zap
 
     # Setup for API Fuzzer. Wrapper so I can call apifuzzer in my shell.
